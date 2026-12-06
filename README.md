@@ -4,10 +4,11 @@ Sviluppatore autodidatta, appassionato di intelligenza artificiale e creatore di
 
 L'idea è semplice: troppe cose che servono ogni giorno (un curriculum, un PDF da firmare, un video senza filigrana, sapere quante tasse si pagano) sono chiuse dietro un abbonamento. Io le rifaccio da zero, in italiano, semplici e curate come un prodotto a pagamento, e le regalo. Codice aperto, niente pubblicità, e i tuoi file non lasciano mai il tuo dispositivo.
 
-**🛠️ Cosa ho pubblicato finora** — 18 programmi, tutti nel browser, senza installare nulla:
+**🛠️ Cosa ho pubblicato finora** — 19 programmi, tutti nel browser, senza installare nulla:
 
 | Programma | A cosa serve |
 |---|---|
+| [Latino e Greco](https://freeshelf-it.github.io/traduci-latino-greco/) | Analisi, bozza di traduzione e lettura ad alta voce per chi studia latino e greco |
 | [QR per Sempre](https://freeshelf-it.github.io/qr-per-sempre/) | Codici QR che non scadono mai, con colori e logo |
 | [Traduci Documenti](https://freeshelf-it.github.io/traduci-documenti/) | Word, PDF e testi tradotti con l'originale a fronte |
 | [Pulisci Audio](https://freeshelf-it.github.io/pulisci-audio/) | Via il rumore di fondo da vocali, lezioni e video |
