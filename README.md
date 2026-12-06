@@ -4,10 +4,11 @@ Sviluppatore autodidatta, appassionato di intelligenza artificiale e creatore di
 
 L'idea è semplice: troppe cose che servono ogni giorno (un curriculum, un PDF da firmare, un video senza filigrana, sapere quante tasse si pagano) sono chiuse dietro un abbonamento. Io le rifaccio da zero, in italiano, semplici e curate come un prodotto a pagamento, e le regalo. Codice aperto, niente pubblicità, e i tuoi file non lasciano mai il tuo dispositivo.
 
-**🛠️ Cosa ho pubblicato finora** — 20 programmi, tutti nel browser, senza installare nulla:
+**🛠️ Cosa ho pubblicato finora** — 21 programmi, tutti nel browser, senza installare nulla:
 
 | Programma | A cosa serve |
 |---|---|
+| [Separa Voce](https://freeshelf-it.github.io/separa-voce/) | Karaoke e basi: separa voce, batteria, basso e strumenti di qualsiasi canzone |
 | [Ripassa](https://freeshelf-it.github.io/ripassa/) | Flashcard e quiz con ripetizione spaziata, Impara, Test e Abbinamenti |
 | [Latino e Greco](https://freeshelf-it.github.io/traduci-latino-greco/) | Analisi, bozza di traduzione e lettura ad alta voce per chi studia latino e greco |
 | [QR per Sempre](https://freeshelf-it.github.io/qr-per-sempre/) | Codici QR che non scadono mai, con colori e logo |
@@ -29,9 +30,9 @@ L'idea è semplice: troppe cose che servono ogni giorno (un curriculum, un PDF d
 | [Abbonamenti in Chiaro](https://freeshelf-it.github.io/abbonamenti-in-chiaro/) | Quanto spendi davvero in abbonamenti, e i promemoria |
 | [CV Libero](https://freeshelf-it.github.io/cv-libero/) | Curriculum e lettera di presentazione, PDF senza filigrana |
 
-**🔜 Prossimo:** Separa Voce, per fare karaoke e basi musicali separando voce e strumenti, e altri programmi pensati per i più giovani. [Ecco cosa arriva dopo](https://github.com/Freeshelf-it).
+**🔜 Prossimo:** Mappe Concettuali, per fare mappe e schemi per studiare (anche con un DSA), e altri programmi pensati per i più giovani. [Ecco cosa arriva dopo](https://github.com/Freeshelf-it).
 
-**🧠 Con cosa lavoro:** JavaScript nel browser, WebAssembly, modelli di AI che girano in locale (Whisper, BiRefNet, Piper, Tesseract, MediaPipe, RNNoise, Opus-MT, jsQR), WebCodecs, GitHub Pages.
+**🧠 Con cosa lavoro:** JavaScript nel browser, WebAssembly, modelli di AI che girano in locale (Whisper, BiRefNet, Piper, Tesseract, MediaPipe, RNNoise, Opus-MT, jsQR, Demucs), WebCodecs, GitHub Pages.
 
 **💛 Vuoi aiutarmi?** FreeShelf resta gratis comunque. Se ti è stato utile, [sostienilo su GitHub Sponsors](https://github.com/sponsors/Freeshelf-it) oppure, semplicemente, fallo conoscere a qualcuno che sta pagando per una cosa che potrebbe avere gratis.
 
