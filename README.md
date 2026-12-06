@@ -4,10 +4,11 @@ Sviluppatore autodidatta, appassionato di intelligenza artificiale e creatore di
 
 L'idea è semplice: troppe cose che servono ogni giorno (un curriculum, un PDF da firmare, un video senza filigrana, sapere quante tasse si pagano) sono chiuse dietro un abbonamento. Io le rifaccio da zero, in italiano, semplici e curate come un prodotto a pagamento, e le regalo. Codice aperto, niente pubblicità, e i tuoi file non lasciano mai il tuo dispositivo.
 
-**🛠️ Cosa ho pubblicato finora** — 13 programmi, tutti nel browser, senza installare nulla:
+**🛠️ Cosa ho pubblicato finora** — 14 programmi, tutti nel browser, senza installare nulla:
 
 | Programma | A cosa serve |
 |---|---|
+| [Lettere Pronte](https://freeshelf-it.github.io/lettere-pronte/) | Disdette, recessi, reclami e rimborsi già scritti |
 | [Fototessera](https://freeshelf-it.github.io/fototessera/) | La foto per carta d'identità e passaporto, fatta in casa |
 | [Fattura Facile](https://freeshelf-it.github.io/fattura-facile/) | La fattura elettronica per i forfettari, senza abbonamento |
 | [Stima Forfettario](https://freeshelf-it.github.io/stima-forfettario/) | Quanto ti resta con la partita IVA forfettaria, con scadenze e fonti |
@@ -22,7 +23,7 @@ L'idea è semplice: troppe cose che servono ogni giorno (un curriculum, un PDF d
 | [Abbonamenti in Chiaro](https://freeshelf-it.github.io/abbonamenti-in-chiaro/) | Quanto spendi davvero in abbonamenti, e i promemoria |
 | [CV Libero](https://freeshelf-it.github.io/cv-libero/) | Curriculum e lettera di presentazione, PDF senza filigrana |
 
-**🔜 Prossimo:** Lettere Pronte, disdette, recessi e reclami già scritti da compilare. [Ecco cosa arriva dopo](https://github.com/Freeshelf-it).
+**🔜 Prossimo:** Registra Schermo, per registrare schermo, voce e webcam senza filigrana. [Ecco cosa arriva dopo](https://github.com/Freeshelf-it).
 
 **🧠 Con cosa lavoro:** JavaScript nel browser, WebAssembly, modelli di AI che girano in locale (Whisper, BiRefNet, Piper, Tesseract), GitHub Pages.
 
