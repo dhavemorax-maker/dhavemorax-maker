@@ -4,10 +4,11 @@ Sviluppatore autodidatta, appassionato di intelligenza artificiale e creatore di
 
 L'idea è semplice: troppe cose che servono ogni giorno (un curriculum, un PDF da firmare, un video senza filigrana, sapere quante tasse si pagano) sono chiuse dietro un abbonamento. Io le rifaccio da zero, in italiano, semplici e curate come un prodotto a pagamento, e le regalo. Codice aperto, niente pubblicità, e i tuoi file non lasciano mai il tuo dispositivo.
 
-**🛠️ Cosa ho pubblicato finora** — 17 programmi, tutti nel browser, senza installare nulla:
+**🛠️ Cosa ho pubblicato finora** — 18 programmi, tutti nel browser, senza installare nulla:
 
 | Programma | A cosa serve |
 |---|---|
+| [QR per Sempre](https://freeshelf-it.github.io/qr-per-sempre/) | Codici QR che non scadono mai, con colori e logo |
 | [Traduci Documenti](https://freeshelf-it.github.io/traduci-documenti/) | Word, PDF e testi tradotti con l'originale a fronte |
 | [Pulisci Audio](https://freeshelf-it.github.io/pulisci-audio/) | Via il rumore di fondo da vocali, lezioni e video |
 | [Registra Schermo](https://freeshelf-it.github.io/registra-schermo/) | Schermo, voce e webcam senza filigrana, con modalità gaming |
@@ -26,9 +27,9 @@ L'idea è semplice: troppe cose che servono ogni giorno (un curriculum, un PDF d
 | [Abbonamenti in Chiaro](https://freeshelf-it.github.io/abbonamenti-in-chiaro/) | Quanto spendi davvero in abbonamenti, e i promemoria |
 | [CV Libero](https://freeshelf-it.github.io/cv-libero/) | Curriculum e lettera di presentazione, PDF senza filigrana |
 
-**🔜 Prossimo:** nuovi programmi anche per i più giovani: li stiamo scegliendo ora. [Ecco cosa arriva dopo](https://github.com/Freeshelf-it).
+**🔜 Prossimo:** Ripassa, flashcard e quiz per studiare senza abbonamento, e altri programmi pensati per i più giovani. [Ecco cosa arriva dopo](https://github.com/Freeshelf-it).
 
-**🧠 Con cosa lavoro:** JavaScript nel browser, WebAssembly, modelli di AI che girano in locale (Whisper, BiRefNet, Piper, Tesseract, MediaPipe, RNNoise, Opus-MT), WebCodecs, GitHub Pages.
+**🧠 Con cosa lavoro:** JavaScript nel browser, WebAssembly, modelli di AI che girano in locale (Whisper, BiRefNet, Piper, Tesseract, MediaPipe, RNNoise, Opus-MT, jsQR), WebCodecs, GitHub Pages.
 
 **💛 Vuoi aiutarmi?** FreeShelf resta gratis comunque. Se ti è stato utile, [sostienilo su GitHub Sponsors](https://github.com/sponsors/Freeshelf-it) oppure, semplicemente, fallo conoscere a qualcuno che sta pagando per una cosa che potrebbe avere gratis.
 
